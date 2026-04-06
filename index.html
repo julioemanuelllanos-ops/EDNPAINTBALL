@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDN Jujuy | Paintball & Hidrogel Neon Arena</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+	<script src="https://unpkg.com/lucide@latest"></script>
+        :root {
+            --neon-green: #39FF14;
+            --neon-pink: #FF00FF;
+            --neon-blue: #00FFFF;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #050505; }
+        .neon-border-green { border: 2px solid var(--neon-green); box-shadow: 0 0 15px var(--neon-green); }
+        .neon-text-pink { color: var(--neon-pink); text-shadow: 0 0 10px var(--neon-pink); }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(5,5,5,0.4), #050505), url('https://images.unsplash.com/photo-1773544616823-feab3963c1e6?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); background-size: cover; background-position: center; }
+        .btn-glow:hover { box-shadow: 0 0 25px var(--neon-blue); transform: scale(1.05); }
+    </style>
+</head>
+<body class="text-gray-100 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass px-6 py-2 flex justify-between items-center">
+    <div class="flex items-center gap-3">
+        <img src="logo-edn.png" alt="Logo EDN Paintball" class="h-12 md:h-16 w-auto">
+        
+        <div class="flex flex-col leading-none">
+            <span class="font-extrabold text-xl tracking-tighter text-white">EDN</span>
+            <span class="text-cyan-400 font-bold text-xs tracking-[0.2em]">JUJUY</span>
+        </div>
+    </div>
+    
+    </nav>
+
+    <section class="h-screen hero-gradient flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <div class="inline-block px-4 py-1 border border-cyan-400 rounded-full text-cyan-400 text-xs font-bold mb-6 tracking-widest animate-pulse">
+                LA ARENA MÁS ÉPICA DE JUJUY
+            </div>
+	<img src="logo-edn.png" alt="Logo EDN" class="mx-auto mb-8 h-40 md:h-64 drop-shadow-[0_0_30px_rgba(255,0,255,0.3)]">
+
+            <h1 class="text-5xl md:text-8xl font-extrabold mb-6 italic italic uppercase">
+                ADRENALINA BAJO EL <span class="neon-text-pink">NEÓN</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Siente el ritmo de la música mientras dominas el campo de batalla. Paintball y Hidrogel con una atmósfera única.
+            </p>
+            <a href="#contacto" class="bg-cyan-400 text-black px-10 py-5 rounded-2xl font-extrabold text-xl btn-glow transition inline-block">
+                RESERVAR MI BATALLA
+            </a>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-6xl font-extrabold uppercase italic">Elige tu <span class="text-green-400">Juego</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10">
+        
+        <div class="group relative overflow-hidden rounded-3xl glass border-b-4 border-pink-500 transition-all duration-500 hover:-translate-y-2">
+            <div class="h-64 overflow-hidden">
+                <img src="IMG_5184.jpg" alt="Cancha de Paintball Neón" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-60 group-hover:opacity-100">
+            </div>
+            
+            <div class="p-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="text-3xl">🔫</span>
+                    <h2 class="text-3xl font-extrabold text-pink-500 uppercase tracking-tighter">Paintball Táctico</h2>
+                </div>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    Estrategia pura para mayores de 18 años. Siente la presión, el impacto y la gloria de la victoria en nuestra arena glow-in-the-dark con obstáculos tácticos.
+                </p>
+                <div class="flex items-center gap-2 text-xs font-bold text-gray-500 uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-pink-500 animate-ping"></span>
+                    Equipo profesional incluido
+                </div>
+            </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-3xl glass border-b-4 border-cyan-400 transition-all duration-500 hover:-translate-y-2">
+            <div class="h-64 overflow-hidden">
+                <img src="IMG_2865.jpg" alt="Zona de Hidrogel y Cumpleaños" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-60 group-hover:opacity-100">
+            </div>
+            
+            <div class="p-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="text-3xl">🎯</span>
+                    <h2 class="text-3xl font-extrabold text-cyan-400 uppercase tracking-tighter">Gel Blasters</h2>
+                </div>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    Diversión de alta intensidad sin dolor para reclutas desde los **7 años**. Munición biodegradable de agua y máxima adrenalina con música a tope.
+                </p>
+                <div class="flex items-center gap-2 text-xs font-bold text-gray-500 uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                    Ideal para cumpleaños infantiles
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <section id="packs" class="py-24 px-6">
+        <h2 class="text-center text-5xl font-extrabold mb-16 uppercase italic">Nuestros <span class="text-cyan-400">Combos</span></h2>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            
+            <div class="glass p-8 rounded-3xl relative overflow-hidden border border-gray-800 transition hover:border-pink-500">
+                <h3 class="text-2xl font-bold mb-2 uppercase">EDN Mini</h3>
+                <div class="text-4xl font-extrabold text-pink-500 mb-6">$20.000 <span class="text-sm text-gray-400 font-normal">/ pers.</span></div>
+                <ul class="space-y-4 text-sm text-gray-300">
+                    <li class="flex items-center gap-2">✅ Mínimo 8 personas</li>
+                    <li class="flex items-center gap-2">✅ Paintball (100 tiros) o Hidrogel (2 recargas)</li>
+                    <li class="flex items-center gap-2">✅ Catering Snacks + Bebida</li>
+                    <li class="flex items-center gap-2">✅ Invitaciones Digitales</li>
+                </ul>
+                <a href="https://wa.me/3884470256" class="block text-center mt-10 border border-pink-500 py-3 rounded-xl font-bold hover:bg-pink-500 transition">ELEGIR MINI</a>
+            </div>
+
+            <div class="glass p-8 rounded-3xl relative overflow-hidden border-2 border-cyan-400 scale-105 shadow-2xl">
+                <div class="absolute top-0 right-0 bg-cyan-400 text-black px-4 py-1 text-xs font-black uppercase">RECOMENDADO</div>
+                <h3 class="text-2xl font-bold mb-2 uppercase">EDN Power</h3>
+                <div class="text-4xl font-extrabold text-cyan-400 mb-6">$27.000 <span class="text-sm text-gray-400 font-normal">/ pers.</span></div>
+                <ul class="space-y-4 text-sm text-gray-300">
+                    <li class="flex items-center gap-2 text-cyan-400">✅ +3 Recargas de Hidrogel</li>
+                    <li class="flex items-center gap-2 font-bold">✅ Catering Fast Food (Pizzas, Panchos, Hamburguesas)</li>
+                    <li class="flex items-center gap-2">✅ Espacio ambientado y Fotos</li>
+                    <li class="flex items-center gap-2">✅ Coordinador de Juego</li>
+                </ul>
+                <a href="https://wa.me/3884470256" class="block text-center mt-10 bg-cyan-400 text-black py-3 rounded-xl font-extrabold btn-glow transition">ELEGIR POWER</a>
+            </div>
+
+            <div class="glass p-8 rounded-3xl relative overflow-hidden border border-gray-800 transition hover:border-green-400">
+                <h3 class="text-2xl font-bold mb-2 uppercase">EDN Experience</h3>
+                <div class="text-4xl font-extrabold text-green-400 mb-6">$29.000 <span class="text-sm text-gray-400 font-normal">/ pers.</span></div>
+                <ul class="space-y-4 text-sm text-gray-300">
+                    <li class="flex items-center gap-2 text-green-400">✅ +5 Recargas de Hidrogel</li>
+                    <li class="flex items-center gap-2">✅ Catering Finger Food + Chocotorta</li>
+                    <li class="flex items-center gap-2">✅ Zona Chill para Adultos</li>
+                    <li class="flex items-center gap-2">✅ Invitaciones Personalizadas</li>
+                </ul>
+                <a href="https://wa.me/3884470256" class="block text-center mt-10 border border-green-400 py-3 rounded-xl font-bold hover:bg-green-400 hover:text-black transition">ELEGIR EXPERIENCE</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 px-6 bg-zinc-900/30">
+        <div class="max-w-3xl mx-auto glass p-10 rounded-3xl shadow-2xl">
+            <h2 class="text-3xl font-extrabold mb-8 text-center uppercase">Asegura tu <span class="text-pink-500">Lugar</span></h2>
+            <form action="#" class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 mb-2 uppercase">Nombre Completo</label>
+                    <input type="text" placeholder="Ej. Juan Perez" class="w-full bg-black/50 border border-zinc-700 p-4 rounded-xl focus:outline-none focus:border-cyan-400">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 mb-2 uppercase">Fecha Tentativa</label>
+                    <input type="date" class="w-full bg-black/50 border border-zinc-700 p-4 rounded-xl focus:outline-none focus:border-cyan-400">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 mb-2 uppercase">N° de Jugadores</label>
+                    <input type="number" placeholder="Mínimo 8" class="w-full bg-black/50 border border-zinc-700 p-4 rounded-xl focus:outline-none focus:border-cyan-400">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 mb-2 uppercase">Tipo de Arma</label>
+                    <select class="w-full bg-black/50 border border-zinc-700 p-4 rounded-xl focus:outline-none focus:border-cyan-400">
+                        <option>Paintball (+18)</option>
+                        <option>Hidrogel (+7)</option>
+                    </select>
+                </div>
+                <div class="md:col-span-2">
+                    <button type="submit" class="w-full bg-white text-black py-4 rounded-xl font-black text-lg hover:bg-cyan-400 transition duration-500 uppercase">Verificar Disponibilidad</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+<section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            
+            <div class="space-y-6">
+                <h2 class="text-3xl font-extrabold uppercase tracking-tighter">Nuestra <span class="text-cyan-400">ubicación</span></h2>
+                <div class="rounded-3xl overflow-hidden neon-border-green h-[400px] grayscale hover:grayscale-0 transition duration-500 shadow-2xl">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3458.681221021377!2d-65.28734672486958!3d-24.21650847835516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x941b070029006e63%3A0xff51dc1422bab905!2sEDN%20Paintball!5e1!3m2!1ses-419!2sar!4v1773545689048!5m2!1ses-419!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <p class="text-gray-500 text-sm italic">📍 San Salvador de Jujuy, Argentina. Haz clic para ver la ruta.</p>
+            </div>
+
+            <div class="space-y-6">
+                <h2 class="text-3xl font-extrabold uppercase tracking-tighter">Preguntas <span class="text-pink-500">frecuentes</span></h2>
+                
+                <div class="space-y-4">
+                    <div class="glass p-6 rounded-2xl">
+                        <h4 class="font-bold text-cyan-400 mb-2">¿Cuál es la edad mínima?</h4>
+                        <p class="text-gray-400 text-sm">Para Hidrogel recibimos niños desde los 7 años. Para Paintball, por seguridad y potencia, la edad mínima es de 18 años.</p>
+                    </div>
+
+                    <div class="glass p-6 rounded-2xl border-l-2 border-pink-500">
+                        <h4 class="font-bold text-pink-500 mb-2">¿Es seguro el juego?</h4>
+                        <p class="text-gray-400 text-sm">Absolutamente. Proveemos máscaras reforzadas y chalecos. Además, cada partida cuenta con un coordinador y asistente que supervisan el cumplimiento de las normas.</p>
+                    </div>
+
+                    <div class="glass p-6 rounded-2xl">
+                        <h4 class="font-bold text-green-400 mb-2">¿Qué ropa debo llevar?</h4>
+                        <p class="text-gray-400 text-sm">Recomendamos ropa larga, cómoda y calzado deportivo. ¡Trae guantes!¡No te preocupes por las manchas! Las municiones de hidrogel y pintura son biodegradables y fáciles de lavar.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="py-16 border-t border-zinc-900 bg-black text-center">
+    <div class="mb-8 flex justify-center gap-8">
+        <a href="https://www.instagram.com/ednjujuy/" target="_blank" 
+           class="text-zinc-500 hover:text-pink-500 transition-all duration-300 transform hover:scale-125">
+            <i data-lucide="instagram" class="w-8 h-8"></i>
+        </a>
+        
+        <a href="https://www.facebook.com/EDNPaintball" target="_blank" 
+           class="text-zinc-500 hover:text-blue-500 transition-all duration-300 transform hover:scale-125">
+            <i data-lucide="facebook" class="w-8 h-8"></i>
+        </a>
+        
+        <a href="https://wa.me/3884470256" target="_blank" 
+           class="text-zinc-500 hover:text-green-500 transition-all duration-300 transform hover:scale-125">
+            <i data-lucide="message-circle" class="w-8 h-8"></i>
+        </a>
+    </div>
+    
+    <div class="space-y-2">
+        <p class="text-zinc-400 font-bold tracking-widest uppercase text-sm">EDN JUJUY</p>
+        <p class="text-zinc-600 text-xs">San Salvador de Jujuy, Argentina</p>
+    </div>
+    
+    <p class="text-zinc-800 text-[10px] mt-10 italic uppercase tracking-[0.3em]">Arena Neón & Tactical Combat</p>
+</footer>
+
+<script>
+  lucide.createIcons();
+</script>
+
+<a 
+    href="https://wa.me/3884470256?text=Hola%20EDN%20Jujuy!%20Quiero%20reservar%20una%20batalla%20neón%20y%20consultar%20por%20los%20packs." 
+    target="_blank" 
+    class="fixed bottom-6 right-6 z-[100] group flex items-center"
+>
+    <span class="mr-3 bg-white text-black px-4 py-2 rounded-xl font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-xl">
+        ¡Reserva tu batalla!
+    </span>
+    
+    <div class="bg-[#25D366] p-4 rounded-full shadow-[0_0_20px_rgba(37,211,102,0.6)] hover:shadow-[0_0_35px_rgba(37,211,102,0.9)] transition-all duration-300 transform group-hover:scale-110">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.104-1.076a7.863 7.863 0 0 0 3.89 1.024h.001c4.367 0 7.926-3.558 7.93-7.926a7.855 7.855 0 0 0-2.324-5.6zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </div>
+</a>
+
+<script>lucide.createIcons();</script>
+
+</body>
+</html>
